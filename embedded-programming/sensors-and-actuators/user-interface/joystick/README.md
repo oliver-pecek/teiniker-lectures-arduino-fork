@@ -51,4 +51,8 @@ void loop()
 }
 ```
 
+## Exercise
+
+* [Joystick with two LEDs](joystick-two-leds-exercise/)
+
 *Egon Teiniker, 2020 - 2022, GPL v3.0* 

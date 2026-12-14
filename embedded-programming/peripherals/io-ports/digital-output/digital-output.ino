@@ -5,7 +5,7 @@
  * 
  * see: https://www.arduino.cc/en/Tutorial/BuiltInExamples/Blink
  *
- * Exercise: Change blink frequency to 5 HZ
+ * Exercise: Change blink frequency to 5 Hz
  */
 
 //#define LED_PIN  13

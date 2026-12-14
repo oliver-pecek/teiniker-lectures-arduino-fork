@@ -1,5 +1,5 @@
 /*
- * Digital Output PWD
+ * Digital Output PWM
  */
 
 const int LED_PIN = 9;

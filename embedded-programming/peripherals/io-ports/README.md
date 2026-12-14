@@ -73,6 +73,8 @@ _Example:_ [Tinkercad: Digital Input - Pull-Up](https://www.tinkercad.com/things
 
 ![Digital Input](figures/DigitalerInputPullup.png)
 
+_Exercise:_ [Digital Input Logic](digital-input-logic-exercise/)
+
 
 # Analog Ports
 
